@@ -1,0 +1,66 @@
+Scanner-Predefined class                  
+=========================
+System---C
+
+Get the input from the user at the run time.
+It is present in package java.util 
+
+
+Default java package is java.lang
+Super class of all java classes : Object
+
+Syntax
+======
+ Scanner refName=new Scanner(System.in);  
+
+ refName.Scannermethods();
+
+system.out.println()
+
+ ScannerMethods:
+ ==============
+ nextInt();-->9d
+ nextByte();-->2d
+ nextShort();-->4d
+ nextLong();-->19d 
+ nextBoolean();
+ nextFloat();
+ nextDouble();
+
+To String  value:                       
+-------------------
+next(); 
+nextLine(); 
+
+To get the character:         0123456      charAt(2)
+------------------------      java123 ----->   v 
+next().charAt(0);           
+              
+nextLine()
+===========
+It accept the space.
+
+next()
+====
+It ignore the space.
+
+for reading a character:
+---------------------------
+next().charAt(0)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                               

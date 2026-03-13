@@ -1,0 +1,147 @@
+STRING METHODS:      		 non primitive datatype		
+================        
+-String is a predefined class present in java.lang package                                                      
+-String is defined as collection of character enclosed within the " ".                    
+-Default value of string is null.                          12345678                  null--undefined value or unassigned value           
+-String is an index based one---(position)                 01234567     012345   
+-Index starts with 0 and ends with length-1.              "java 123"   "python"                                                                    
+"java 1@" ---------------LENGTH=7  --------0 to 6               	             
+							
+01234567
+java@123        
+                                                                  
+length=lastindex+1   ---->  length=7+1=8                            
+
+
+or
+lastindex=length-1  ---->  last index = 8-1=7    
+
+
+Methods:
+========
+1.charAt(index)-->It is used to find the character present in the particular index value  
+
+2.indexOf(value)-->It is used to find the index of the particular value.
+
+3.toUpperCase()-->To convert String to its Upper Case
+4.toLowerCase()-->To convert String to its Lower Case
+
+5.isEmpty()-->To check whether the string is empty or not.  
+
+6.startsWith(value)-->to check whether the string starts with the particular value
+
+7.endsWith(value)-->to check whether the string end with the particular value
+
+8.lastIndexOf(value)-->To find the last index of the particular value
+
+9.contains(value)-->to check whether the  particular value present or not
+
+10.equals()-->To compare 2 strings and it is case sensitive.
+
+11.equalsIgnoreCase()--> To compare 2 strings and it is  not case sensitive
+
+12.compareTo()-->To compare 2 strings based on ASCII value
+
+13.length()-->To find the length of the given string
+
+14.replace(old,new)-->to replace one char or word into another char or word
+
+15.replaceAll(old,new)-->to replace all the occurence of one char or word into another char or word  
+
+16.trim()-->to remove spaces present before and after the words.
+
+17.subString(start Index)-->To start with particular index value.  
+
+18.subString(start Index,end Index)-->To start with and ends with the particular index value.
+
+19.split()-->To split the string based on the argument.
+
+
+
+ASCII VALUE : // American standard code for information interchange
+==============                   
+                                                s1-s2               
+A-Z ------- 65  to 90    W-65 ;   w-97          W-w-->65-97=-32         97-54                                       
+a-z ------- 97 to 122           
+space ----- 32                                                          
+0-9 ------- 48 to 57    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 1        2     3a       3b      3c     3d        4
+i=1     i<=3    j=1      j<=i     j     j++       i++  
+========================================================
+
+i=1     1<=3t   j=1     1<=1t     1    1+1=2      
+
+                j=2     2<=1f===========false     1+1=2
+
+i=2     2<=3t   j=1     1<=2t     1      2 
+                j=2     2<=2t     2      3
+                j=3     3<=2f=========false       2+1=3
+
+i=3     3<=3t   j=1     1<=3t     1      2  
+                j=2     2<=3t     2      3
+                j=3     3<=3t     3      4
+                j=4     4<=3f ==========false     3+1=4
+i=4      4<=3f================================================loop terminated ===false
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Total-9(Index starts from 0 to length-1)
+
+
+
+0	1	2	3	4	5	6	7	8
+g	o	o	d		d	a	y	!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,29 @@
+
+SINGLETON:
+
+Singleton class or Singleton design pattern
+===========================================
+When you want to create object for the same class multiple times, we can make that class as singleton class to avoid memory wastage.
+
+Steps
+=====
+
+Step1: Declare your object for the class as static and null
+Step2: Declare your constructor as private(Because i cannot use object creation syntax in another class)
+Step3: Create the object inside the method
+Step4:Create all the method you want 
+
+
+SINGLETON CLASS
+-----------------
+The class which contains only one object is called Singleton class.
+
+
+Whenever we want to store the result of the method in a variable ,we have to 
+give datatype as the return type.
+
+Whenever we want to store the store object as the result of the method, we have to
+give class name as the return type
+
+
+

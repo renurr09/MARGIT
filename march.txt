@@ -1,0 +1,15 @@
+name
+mail id
+phno
+current topic
+mode
+normal/ft
+passedout year
+degree
+bd/normal
+
+
+Elavarasi-->2017-->50k-->
+Dinesh-->2013-->
+Archana-->2019-->1L-->50k-Reamaing 50k
+

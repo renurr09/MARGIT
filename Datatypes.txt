@@ -1,0 +1,150 @@
+DataTypes in Java:   name=karthick   age=21
+=================
+syntax:
+--------
+empId=123
+
+DataType var=value;
+
+int  a=10
+1 Byte=8 bits
+
+1.Primitive Datatypes:---->basic datatypes
+===================== 
+Datatype                size(Byte)             Wrapper class	         Bit                 Defaultvalue   
+-----------             -----------           ----------------       ---------            --------------
+  
+byte 2d 	               1                      Byte                8           	        0
+short	4d                     2                      Short               16                    0
+int    9d	               4                      Integer             32           	        0   
+long 19d		       8                      Long                64                    0
+float 	 	 	       4                      Float               32                   0.0                 
+double  	 	       8                      Double              64           	       0.0 
+   
+char     'A'                   2                      Character            16                  \u000
+
+boolean  		       1                       Boolean             8                    true/false
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+2.Non-primitive Datatype:--------->Class type          null-------UnAssigned value or Undefined Value   
+=================
+String-""                                                                                        
+========                                            
+                                                            
+*pre defined class             "greens@123"                       
+*collection of character     
+
+Wrapperclass-------Classes of primitive datatype
+
+                                                                            memory location
+Variable--name of a memory location where datas get stored.        Java---->12345678(data)
+        --it is used to store the values/datas.                        
+
+Ex:
+name="anu";
+age =23;
+
+declaration(1)
+-----------                    
+
+datatype variableName; 
+
+byte idNo;
+
+
+initialization (2)                          
+--------------
+variableName = value; 
+
+
+idNo=123;
+
+               
+declaration and initialization     
+------------------------------
+
+datatype variableName = value;   
+
+Ex:
+
+int age = 23;
+
+char initial = 'A';
+
+String name = "Anupriya";
+
+
+
+Whole number-------byte,short,int,long
+
+Floating point numbers------float,double
+
+char--------------------one single character that may be an alphabet,special character or number-----' 'declared inside single quotes
+
+boolean-----------------true or false
+
+String---------collection of characters within double quotes--------Eg:"greens123@gmail.com"
+
+
+Range calculating formula
+----------------------------
+
+range =  -(2^n-1) to ((2^n-1)-1)
+
+byte---n=8
+         =-2^7 to ((2^7)-1)
+         = -128 to 127  -----2d    100---999
+short---n=16
+ 
+
+        -2^15 to (2^15)-1)
+        -32768 to 32767-----4d
+
+Wrapper class
+--------------   
+class of data type is called wrapper class
+
+Eg:
+==
+int-primitive datatype
+Integer-wrapper class(int)
+
+
+
+
+
+
+
+Note:
+-------
+byte b=12;
+short t=2133;
+long ph=123l;('l' must be added at the end of any long value)
+float fo=23.56f;('f' must be added at the end of any float value)
+
+
+Why java is not completely Object oriented or 100% object oriented?
+Since we use primitive datatypes in java,we cannot say java is completly object oriented.
+
+
+
+
+
+
+
+
+1.What is java?
+2.Features of java?
+3.What is jdk&jre&jvm?
+4.What is class?
+5.What is method?
+6.What is Object?
+7.What is Oops?
+8.Principles of Oops?
+ 
+
+
+
+
+
+

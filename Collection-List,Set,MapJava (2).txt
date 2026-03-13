@@ -1,0 +1,415 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Arrays:
+=====
+Array is used to store multiple values of similar datatype in a single variable
+
+Disdvantage:
+---------------
+1.Size of array fixed at compile time(static)---we cant change the size at run time
+2.Memory wastage can be high
+3.Only values of similar datatype can be stored.
+
+int[] s=new int[10];
+a[0]=10;
+
+//s.length=10(0 to 9)
+
+s[0]	s[1]	s[2]	s[3]	s[4]	s[5]	s[6]	s[7]	s[8]	s[9]	
+120	124	128	132	136	140	144	148	152	156------------memory location
+
+
+s[0]=30;
+
+s[0]	s[1]	s[2]	s[3]	s[4]	s[5]	s[6]	s[7]	s[8]	s[9]	
+120	124	128	132	136	140	144	148	152	156------------memory location
+30
+
+Used memory space-4 byte			unused memory space--36 bytes
+
+I----interface 		
+C---Class         int a[] = new int[size]        var[index]=value;
+
+
+Collection:(jdk 1.5)-----------interface
+-------------
+Storing multiple values of dissimilar datatype in a single variable.      
+Memory is not fixed
+memory wastage is low due to memory is allocated at run time.  
+
+
+int a = 10;
+String a = "30"
+
+
+List
+Set
+Map
+
+I --------- I		---extends
+I----------C		---implements
+
+
+
+List:interface 
+---------------
+List is an index based	                                                                                                                                                                                                                                                                                    List allows duplicates
+List prints in insertion order			
+List allows 'n' null values                                         null----usassigned value(or)undefined   
+We can't instanciate(object creation)  object for interface
+
+
+
+
+List - I
+
+Types of list: 
+--------------
+
+classes under list:
+----------------                            int a = 10;            7--->3.5        2017-->
+ArrayList 
+LinkedList 
+VectorList
+
+//converting child type to parent type -------upcasting
+
+
+
+Vector v=new Vector();
+ArrayList a=new ArrayList();
+LinkedList li=new LinkedList();
+
+
+List li=new ArrayList();
+List li=new LinkedList();
+List li=new Vector();
+
+
+
+
+
+
+Example 1:
+========
+List li=new LinkedList();
+li.add(element);
+li.size()-----to get the number of elements present in a collection object   
+
+apple 	20	10.0	'a' 	20	20
+0	1	2	3	4	5
+
+
+Size----no of elements present in List--------------------li.size()----6
+Eg:Size-6(Index starts from 0 to size-1)=--------0 to 5
+
+int-------
+
+List<>
+
+Generics:
+-----------
+When you want to store  only similar datatype,use Generics in Collection
+jdk 1.5 version
+Generics----->inside the generics(<classname>-----diamond bracket) we need to pass only class name 
+
+Eg:
+int(datatype)----------Integer(wrapper class)
+
+
+
+datatype	            wrapper class
+=======                ==========
+int--------------------Integer
+char-----------------Character
+
+
+String-----------------String
+
+
+Example 2:
+========
+List<Integer> li=new LinkedList<Integer>();
+size()-used to find the number of elements present in list(6-------------(0 to size-1))
+
+70	78	23	45	70	70
+0	1	2	3	4	 5
+
+
+
+
+
+Methods in List:
+============
+add(element)---------To add the element into the list   
+
+get(index)----------To get the element present in the particular index position
+          
+indexOf(element)-------To return the (first occurence)index position of given element
+
+lastIndexOf(element)--To return the (last occurence)index position of given element
+
+isEmpty()----------To check the list is empty or not
+
+add(index,element)---------To add the element into the list in the particular index position	(0,10)
+	                  (Element will get inserted,will not replace the previous element present in that position)
+set(index,element)--------To replace the element present in the particular index position
+
+remove(index)---------To remove the given element
+
+list1.retainAll(list2)------It retains only the common elements in the destination list(left side list)
+
+removeAll()------It removes the common elements in the destination list(left side list)
+
+Contains(element)------Used to check given element present in the list or not.
+
+equals(object)---To check 2 lists are equal or not.
+ 
+addAll(Collection)---To add all the elements present from one collection to another
+
+
+
+
+ArrayList(Array)			LinkedList(Linked list)
+=======					     ========
+1.Insertion,deletion performance	1.Insertion,deletion is performance wise fast
+wise slow
+
+2.Searching,Retrieving is fast		2.Searching,Retrieving is slow
+
+
+          
+ArrayList(C)--faster			Vector--slower
+=======					       ========
+1.Asynchronised(parallely		1.Synchronised(sequential access)
+we can access)
+
+2.Not thread safe			2.Thread safe since it is sequential access			
+
+
+Typecasting:			List l=new ArrayList();------upcasting 
+=========
+Converting one datatype into another datatype
+
+a.Upcasting:
+=======
+int(4 byte)-----------long(8 byte)
+In case of classes/interface,Converting child type into parenttype    child class larudhu parent ku pogudhu 
+
+int a=100;
+		
+long b=a;
+
+list li= new Arraylist
+
+b.Downcasting:
+===========
+long(8 byte)--------int(4 byte)
+In case of classes/interface,Converting parent type into childtype   
+
+
+long a=100;
+		
+int b=(int)a;
+		
+
+Explanation for List li=new ArrayList();
+============================
+--->To call the method we need object
+--->List is an interface,we cannot create an object for interface.
+--->Under List interface,We have 3 classes implementing this List interface.
+--->So create object for the classes we have under List interface and assign that created object to List variable(UPCASTING)
+--->It comes under upcasting
+
+
+List l=new ArrayList();
+
+8870687853--Renuka
+
+Set:Interface				
+=============
+---->Set interface extends Collection interface
+---->Set is not index based-----Set is Value based
+---->Set will not allow duplicates
+---->Since it is not index-based,index based methods we have seen in List will not be allowed here
+---->To iterate all the elements from Set,We can use only enhanced for loop(Normal for loop we cant use)
+---->Set allows only one null
+
+Types of Set
+--------------
+classes of Set
+----------------
+HashSet----C----random order---------unordered
+LinkedHashSet----C----insertion order
+TreeSet----C----Accending order--->Ignore null
+ 
+                         
+
+
+
+methods supported by list but not by set:
+-------------------------------------------
+get(index)
+indexOf(element)
+add(index,element)
+set(index,element)
+
+supported by set
+------------------
+size()
+add(v)
+isEmpty()
+contains()
+remove()---->no return type
+addAll()
+retainAll()
+removeAll
+
+
+L-------L
+L-------S
+S--------L
+S--------S
+
+
+to remove duplicates in an array
+
+
+Map:I
+--------  
+
+(key,value)---pair combination
+Map is key and value based.
+Key does not allow duplicates
+Value allows duplicates
+Each entry in a map will contain a key and value pair combination(Value will be based on key)
+We cannot iterate Map directly,After using entrySet() method,we can iterate the map entries
+
+Types of Map  
+--------------                            
+or classes implementing Map interface
+--------------------------------------------
+HashMap----C-----random order(Unordered)
+LinkedHashMap----C----Insertion order 
+TreeMap-----C----Ascending order 
+HashTable----C----Random order(Unordered)
+      key    value                                                              
+Map<Integer,String> mp=new LinkedHashMap<>();    
+Map<Integer,String> mp=new TreeMap<>();
+Map<Integer,String> mp=new HashMap<>();
+
+
+
+
+
+			       key		       value
+			       ===             ====
+HashMap			1 null		'n' null
+
+LinkedHashMap		1 null		'n' null
+
+TreeMap		    Ignore null	      'n' null
+
+HashTable		    Ignore null	       Ignore null
+
+
+Note:
+====
+Ignore null------If you try to give null---it will throw NullPointerException
+
+
+
+
+
+
+Methods of map
+===========
+put()-- to insert the values 
+getKey()----displaying the corresponding keys values.
+getValues()----displaying the corresponding values.
+values()----displaying the values only and its return type is collection. 
+keySet()----display the keys  only and its return type is set.
+entrySet()--for iterating the map and its return type is set<Entry<>>
+containsKey()--to check whether a particular key is present or not
+containsValue()--to check whether a particular value is present or not
+clear()---to clear all the values
+get()-----to fetch a value by passing key                       get(30)-->     
+remove(key) --------to remove a particular combo                                    
+
+
+
+Difference between HashMap and HashTable                                                                                                                                                                             
+================================
+
+HashMap					HashTable
+=======					========
+Asynchronised(parallel access)	Synchronised(sequential access)
+Not Thread safe				Thread safe
+HashMap allows null values		HashTable doesn't allow null for key or value
+
+
+
+
+
+
+
+
+56789987
+
+String phno = "365869080";
+
+
+
+if(pho){
+
+}
+
+else{
+
+}
+
+string s = "WelcomE";
+
+int i =0;
+
+      //7
+while(i<s.length){
+
+char c = s.charAt(i);
+
+if(ch>='W'&& ch<='E')
+
+upper++;
+}
+
+else if(ch>='e'&& ch<='o'){
+
+lower++;
+
+}
+
+i++;
+}
+sout(upper);
+sout(lower);

@@ -1,0 +1,166 @@
+http://download.eclipse.org/mpc/photon
+
+Software Testing
+===================
+1. Requirement Analysis and gathering --------->Document()
+
+2. Design and planning
+
+3. Developing
+
+4. Testing
+
+5. Deployment
+
+
+Manual 
+
+Automation
+
+Tool : Selenium --------------automate web based app 
+
+
+script :  			
+prg lan : java 
+
+Java - Selenium
+===================     
+
+Normal batch - 90days -20k
+
+fastract batch-45days-25k
+
+Core Java ---------- 20
+
+Selenium Concepts -------- 15
+
+Framework  ----------- DD , POM , Junit , Testng ----------15
+
+Api-sql-interview prepartion classs
+========================================================================50
+
+Source code management tool : GIT 
+
+Defect Tracking tool : JIRA
+
+Integration : Jenkins
+
+BDD - CUcumber
+
+Manual Testing
+
+Interview preparation
+
+Mock Session
+2real time project
+
+==========
+Resume preparation 
+
+wind			mc			lin
+
+code---code		code1	----code1	code2	--- code2
+
+
+code-------code		code				code
+
+
+
+
+
+
+
+Selenium
+----------
+web based app
+free tool , open source
+
+Software Testing
+================
+Manual testing
+Automation testing
+
+
+JAVA INTRODUCTION:    Renuka--->8870687853            
+================ 
+
+C/C++:(1970's)
+--------------
+platform(Operating System) dependent  (wind--------wind, linux------linux, mac----------mac)
+run single application at a time.
+
+Python(1991)--dependent------platform independent(2008).
+ 
+Java(1995)
+-----------
+platform independent(write once run anywhere) (wind---------wind, linux, mac , solaris) OS-Operating System
+run multiple application at a time.
+
+Java main features:
+-----------------------
+simple programming language. 
+
+Easy to run and debug(Error finding/rectification),faster-Compiled language.
+
+.....1
+........2
+............3
+
+free ware,Open source(Source code is available in web,any organisation or individual can make use of it)
+
+Platform independent-----Single code written is capable of running in all the operating systems.       
+window--->mac,solaris,linux
+
+multithreading----We can able to run multiple applications at a time----parallel execution.
+
+portable (wind--------linux)
+
+more secure(FireWall)
+
+
+Terms of Java:
+==============
+
+JDK:
+-----
+java development kit
+whenever i want to run or develop a program in java ,jdk is essential
+
+1.0 to 1.12,1.13,1.14,1.15,1.17,1.18,1.19..
+
+JDK=JRE+JVM ----1.7/1.8------stable version
+
+JRE:
+------                                                           
+Java runtime environment
+It contain predefined files and library                    
+
+JVM:
+--------
+Java virtual machine                                                     
+                                                                                                   
+It is used for memory allocation,execution,object creation;--->heap memory  ;(){}      
+ 
+compiler ------> ; () { }                                                                                                    
+                                       
+                                                                 
+interpreter------> To Converts Source code into byte code
+                                                                    0968
+Source i/p--->binary i/p--->binary o/p--->Source o/p  30---12345    java
+10+20--->30                0954-->30
+
+tools:(IDE-Integrated Development Environment)                 
+-----------------------------------------------
+notepad---time consumption will be high.
+Eclipse--95%--------userfriendly free tool.      (Oxygen 3a , Photon , Mars , Neon ) 
+Netbeans  
+
+paid tool   
+=========                               
+Jdeveloper---oracle    
+RAD--IBM 
+
+
+                
+          
+java program                                                 

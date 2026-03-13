@@ -1,0 +1,467 @@
+Control Statements
+==================
+1.Conditional/Selection statements(if,ifelse,elseif,nested if)
+2.Looping or iteration statements(for,nestedfor,while,dowhile)
+3.Jump Statements(break,continue,return)
+
+
+1.Conditional Statements
+=========================
+if 
+if else
+Nested if                          
+ladder if or elseif  
+===============
+
+if:
+==
+if ( condition ) {
+business logic1;     
+}
+
+
+condition true ---> logic1	     		  		
+
+condition  false -->logic2 
+
+\
+
+
+
+
+if else
+=======
+
+if (condition) {
+business logic;
+}
+else{
+business logic;
+}
+
+cond true----if
+cond false----else
+=======================================
+
+Incase of more than one condition,We have to use operators.
+
+Logical operators:
+
+&& - AND 
+|| - OR
+
+cond1 && cond2 && cond3 ------------true
+
+AND OPERATOR
+
+c1	c2	o/p
+T	T	T 	if
+T	F	F 	else
+F	T	F 	else
+F	F	F 	else
+
+Bitwise And-----------slower &
+
+Logical And-------------faster&&
+
+
+cond1 || cond2 ------------true
+
+OR OPRATOR
+
+c1	c2	o/p
+T	T	T......if
+T	F	T.......if
+F	T	T........if
+F	F	F........else
+
+
+
+
+
+Nested if
+==========
+
+if(condition){     
+
+if(condition){                       
+business logic;                 
+}                                                         
+}                                                         
+else{                                                    
+business logic;
+
+ }
+else{
+business logic;
+
+}
+
+1.1                2.1             2.2                    1.2
+if(cond)---------[if(cond)-------->else()-------------->else(logic)]
+
+Bitwise Operators
+
+& - AND
+| - OR
+
+=======
+
+else if
+=============
+
+if (condition) {
+business logic;
+}                                                         
+else if(condition){                          
+business logic;                     
+}
+else if (condition){                          
+business logic;               
+}
+else{
+bus logic;
+}
+
+
+Looping
+=========      
+
+for,while,dowhile
+
+for
+====
+//       1             2          4
+for (intialisation; condition; inc/dec){                 
+        3
+//Business logic sout(i) 
+}
+
+i++ --->i=i+1
+
+i-- --->i=i-1
+
+
+  1      2         3           4
+i=0      i>10      print-i     i=i+2=0+2=2
+
+i=0      0>10t       0              2
+i=2      2>10t       2              2+2=4
+
+
+only even num mattum print aagum
+
+
+
+
+
+i=0    0<6t        0          0+1=1
+i=1    1<6t        1           2
+i=2    2<6t        2           3
+i=3   3<6t         3           4
+i=4   4<6t         4           5
+i=5  5<6t          5           6
+i=6  6<6false---------------->Loop End
+
+
+
+
+
+
+
+Nested For
+
+For:
+====
+for (intialization; condition; inc/dec){             
+
+for (intialization; condition; inc/dec){
+
+business logic;
+}
+business logic;
+}
+
+
+
+1     2      3.1a    b     c    d        3.2     4
+i=0  i<3     j=0    j<4   p-j   j++      p-i   i++
+i=0  0<3t   j=0    0<4t   0  0+1=1
+            j=1    1<4t   1    2
+            j=2    2<4t   2    3
+            j=3    3<4t   3    4
+            j=4    4<4false------------> 0        1
+
+
+i=1  1<3t   j=0     0<4t   0    1
+            j=1     1<4t   1    2
+            j=2     2<4t   2    3
+            j=3     3<4t   3    4
+            j=4     4<4false---------> 1           2
+
+i=2  2<3t   j=0     0<4t   0    1
+            j=1     1<4t   1    2
+            j=2     2<4t   2    3
+            j=3     3<4t   3    4
+            j=4     4<4false---------> 2            3
+
+i=3  3<3false=========================================LOOP TERMINATE
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+while:    //Entry Controlled loop
+====
+     1
+initialisation
+
+      2
+while(condition){
+      3
+//Business logic
+      4
+//Inc/dec
+}
+
+a=8  a<8  p-a  a++
+
+a=8  8<8false----->End
+                                                      
+do while:   //Exit controlled loop                   
+=======
+     1                                               
+initialisation
+
+do{  
+   2                                                                                                                                                                                                                                                
+bus logic;  
+    3  
+inc/dec;
+}
+     4
+while (condition);
+
+
+====================================
+
+ 1        2        3    4
+a=8    print-a    a++   a<8
+
+a=8       8       8+1=9  9<8false----end
+
+
+
+
+
+
+Switch case:
+==========
+
+switch
+int a=3;
+switch (a){
+
+case 1:
+bus logic;
+break;
+
+case 2:
+bus logic;
+break;
+
+
+case 3:
+bus logic;
+break;
+.
+.
+.
+
+default:
+bus logic;
+
+
+
+
+
+
+
+
+
+
+
+
+Operators:
+==========
+
++	a+b
+-	a-b
+*	a*b
+/	a/b
+=	a=b(Assignment operator,Eg : a=10)
+==	a==b(Comparison operator)
+&&	Logical And
+
+
+
+
+
+
+
+int a=10,b=10;
+a==b--------------Satisfied------------True
+---------------Not Satisfied------------False
+
+
+
+
+
+clgId==3120 deptId==104
+
+student is from Jeppiar college Cs Dept
+
+
+if(clgId==3120 && deptId==104 )
+
+
+Cond1	cond2	&&(output)
+T	T	T	
+T	F	F
+F	T	F
+F	F	F
+
+cond1	cond2	||(o/p)
+T	T	T
+T	F	T
+F	T	T
+F	F	F
+
+
+
+
+if(id>100 || age>18)
+
+
+
+id>100---condition1
+
+age>18----condition2
+                                      
+                                        
+Valid employee
+
+
+
+
+a----Compared with b,c---a is greatest
+
+if(a>b && a>c){
+// a s greatest
+}
+else if(b>c and b>a){
+//b is greatest
+}
+else {
+// c is greatest
+
+
+
+
+JUMPING STATEMENT:
+=================                                 break(20)
+                                                  
+break--------> to terminate loop in the middle   1234..........20...40....50... 
+  
+continue------>to skip particular iteration
+
+system.exit---->to terminate entire program
+
+return 
+
+
+switchcase                                                
+
+Switch case:
+==========
+switch
+int a=3;
+switch (a){
+
+case 1:
+bus logic;
+break;
+
+case 2:
+bus logic;
+break;
+
+                      
+case 3:               
+bus logic;
+break;
+.
+.
+.
+
+default:
+bus logic;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1,2,3,4
+
+i=0  i<10    i==5       p-i   i++
+
+
+i=0  0<10t   0==5false   0      1
+i=1  1<10t   1==5f       1      2
+i=2  2<10t   2==5f       2      3
+i=3  3<10t   3==5f       3      4
+i=4  4<10t   4==5f       4      5
+i=5  5<10t   5=5true=========================break
+
+
+
+
+
+chromeOptions
+addAll(--disible-notification)
+

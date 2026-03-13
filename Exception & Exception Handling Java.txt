@@ -1,0 +1,102 @@
+Exception					                   Error
+
+--->You can handle in runtime			--->cannot be handled in runtime
+Eg:IndexOutOfBoundException			(Eg:jdk crash,Out of memory)
+
+
+
+
+Exception :
+--------------
+Exception is an event which when occurs in a program,program will terminate abnormally.  1.....
+                                                                                         2.....exception
+To avoid the abnormal termination we can use Exception Handling mechanisms.              3.....terminate        
+                                                                                            
+Types of exception:
+-------------------
+1.Unchecked (Exceptions that occur at runtime)     
+2.Checked(Exceptions that occur at Compile time)
+
+1.unchecked exception[run time]  
+================================
+Whenever the exception  occurs at runtime it is called run time exception  
+
+*Arithmetic Exception
+*NullPointerException
+*InputMismatchException
+*ArrayIndexOutofbound exception  
+*StringIndexOutofbound exception
+*IndexOutofbound exception
+*NumberFormatException
+
+2.checked exception[compile time]
+=========================
+Whenever the exception will occur in complietime it is called complie time exception
+-----------------
+*FileNotFoundException
+*IOException
+*SQLException
+*ClassNotFoundException
+Super class of all java :Object
+
+Exception  is the super class of all checked(compile time) and Unchecked(run time) Exceptions
+
+Throwable is the super class of Exception and Error.
+
+Exception handling
+----------------------
+try,catch,finally irukanga ithu 3um block
+try catch finally use panni exception a handle panna porom
+
+endha line la exception varutho atha try block ku inside la kudukanum
+catch block than nama exception ku solution kudupanga
+finally block before line la exception irundhalum illanalum nama kudukura logic a print pannuvanga
+
+
+try--Code which is expected to throw Exception will be kept inside try block.
+catch--Catch block acts as a solution block,it will handle the Exception.-------->printstrackTrace()
+finally---Whether Exception occurs or not,handled or not finally block will always be executed.
+
+throw--->Using throw keyword,we can explicitly throw an Exception,
+---------->Using throw ,we can throw only one Exception at a time.
+---------->throw keyword used inside a block
+
+throws--->Using throws keyword we can declare the Exceptions
+----------->We can declare more than one Exception at a time,
+----------->throws is given in method signature.
+
+try,finally             
+try,catch
+try,catch,finally
+try,multiple catch
+
+
+
+User defined Exception
+=======================
+ To customise your own Exception 
+   
+1. Create a class----Class name---Exception name
+  Eg:InsufficientFundException
+  Eg:EmployeeNotFoundException
+  
+2.Your class should extend Exception class
+  Eg:EmployeeNotFoundException extends Exception
+  
+3.override getMessage() method from Throwable class---To customise msg for your customised Exception
+ 
+4.throw your Exception
+ Eg: throw new ExceptionName();
+  
+5.u can use throws to declare the Exception in method signature or u can handle it using try and catch block
+
+
+
+
+
+
+
+
+
+
+ 

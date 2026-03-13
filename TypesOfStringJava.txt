@@ -1,0 +1,92 @@
+String:   String s = "java" ------->1234567899876(memory address)----java.lang             
+-------      
+System--Class ,String---class,Scanner---class---java.util
+identityHashCode()------to get the memory address of the object(static method)  
+
+Jvm--->Heap memory--->12345678909
+       Heap memory --->6798897590      nama create pandra object la enga store aagum?
+Syntex:
+========     
+classname objrefname=new classname(); 
+objname.methodname 
+ 
+classname.staticname()  
+
+Types of String:
+=================  
+1)Literal String:
+2)Non-Literal String:
+3)Immutable String:
+4)Mutable String:
+           
+Literal String:            
+---------------
+--->Incase of duplicates,it will share the same memory address.   
+--->It is stored in String constants pool area(inside Heap memory)      index   anga outout thappa irukum       
+--->It is memory efficient. 
+
+String s1="java";                               
+String s2="java"; 
+
+
+
+Non-literal string:
+--------------------
+String s3=new String("selenium");
+String s4=new String("selenium");
+
+--->Even incase of duplicates,it creates new memory reference for each object since it uses "new" keyword everytime.
+--->It is stored in the heap memory
+
+
+Immutable String:(cannot be modified)---------can be related with non-literal String
+-----------------------------------------------------------------------------------------------
+String is immutable in Java.
+Once String object created,value cannot be modified at the memory address.
+If you try to modify,it will create new instance (new memory address).
+
+Eg:String----literal string
+                          
+String s1="java";                
+String s2="program"; 
+                                        
+s1=s1.concat(s2);---> s1= s1(java).concat s2(program) = javaprogram
+
+concat - Join the two String
+Append - Join the two String 
+
+Mutable string:(Changeable/Modifiable)----------can be related with literal string   
+-----------------------------------------------------------------------------------------------------
+String object value can be modified at the memory reference.
+Memory efficient
+
+Eg:StringBuffer,StringBuilder  
+
+StringBuffer s1=new StringBuffer("java");
+StringBuffer s2=new StringBuffer("program");
+
+s1=s1.append(s2);
+ 
+StringBuffer:(jdk 1.0)  
+------------------------
+--->Sequential access.
+--->When more than one thread trying to access StringBuffer class,one by one it will allow
+---->Thread safe
+
+StringBuilder(jdk 1.5)
+------------------------
+--->parallel access
+--->More than one thread can  access StringBuilder class at a time.
+--->Not Thread safe.
+
+
+
+
+
+
+
+
+
+
+
+

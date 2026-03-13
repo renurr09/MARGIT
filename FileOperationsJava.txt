@@ -1,0 +1,66 @@
+File Operations:
+===============
+File related operations is called file operation.
+Using file operation,we can create,write,read and update in a file.
+File is a predefined class present in java.io package.
+
+File----Class
+java.io package
+
+
+Methods:
+======
+
+E:\selenium\projects\course\
+
+mkdir()----To create a directory(folder)
+mkdirs()----To create directories
+
+createNewFile()----To create a File
+
+isFile()------Checks whether it is file or not
+isDirectory()-----Checks whether it is directory or not
+
+canWrite()----Checks whether we can write into a file
+canRead()---Checks whether we can read a file
+canExecute()---Checks whether we can execute  a file
+exits()--->To check whether the file is exits or not
+
+
+To list all the files in the given directory
+list()-------returns only file name
+listFiles()-----returns Absolute filepath
+
+
+jar file:
+=====
+commons.io 2.7 
+
+Copy paste jarfile to your project
+Right click the jar----Build path---Add path
+
+
+write------overwrites file
+append-----In addition to previously existing content,it will add the content
+at the end of file
+
+FileUtils----Class
+
+write(File loc,String data,boolean )
+
+
+append ---false-----overwrites content
+append---true-------appends content
+
+\n--newline
+\t---tab
+
+readlines()----To read contents of file-------returns List<String>
+readFileToString----reads all the content of the file and returns it as String object
+
+getAbsolutepath()
+
+
+
+
+

@@ -1,0 +1,13 @@
+MOCK TEST-1
+============
+
+1.What is mean by oops?
+2.Define Class,method and object.
+3.D/W Jdk,Jre and Jvm.
+4.Syntax for object creation and method calling.
+5.What are the data types and its syntax.
+6.What is the purpose of Scanner Class?
+7.Define Samepackage and Differentpackage.
+8.Default package of java?
+9.Features of Java.
+10.What is platform independent?

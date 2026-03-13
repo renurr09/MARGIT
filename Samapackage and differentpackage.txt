@@ -1,0 +1,22 @@
+SAMEPACKAGE:
+============
+Accessing with one class properties (method)in another class of same package by using object creation.
+
+                                                                  
+private----------------->class leval access
+public------------------>global leval access/project level access.
+
+
+
+DIFFERENT PACKAGE :
+===================
+We can access one class properties(methods)in another class of different package by object creation. In addition we have to import that class.
+    
+Syntax:import packagename.classname;  
+
+  
+
+
+
+									
+                                                                                                

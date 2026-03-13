@@ -1,0 +1,72 @@
+We can access one class property from another class by           
+     1.object
+     2.extends
+
+Same package---------obj
+Same package--------ext
+Diff package--------obj
+Diff package--------ext
+
+Access Specifiers/Modifiers 
+=============================
+   Public--- same pack (obj , extends)
+                   diff pack (obj , extends )------global level access
+
+   Private--- class level access
+
+   Protected--- same pack (obj , extends)
+                       diff pack (extends)
+
+   Default---same pack (obj , extends)----package level access
+
+Non-Access Modifiers
+===================
+ Abstract
+ ---------
+      class -- cannot create object ----Abstract class (partial abstraction)
+      method -- cannot write a business logic
+      variable -- not able to declare
+Static
+--------
+       class -- not able to declare
+       method -- same class ---->no need of obj creation,just methodname is enough to call.
+                         diff class---->with extends---->methodname is enough.  
+                         diff class---->without extends--->classname.methodname;
+
+       variable -- same class---->just variable name is enough
+                         diff class ----->with extends---->variable name is enough
+                         diff class----->without extands---->class name.variable name;
+ Final ----> class level access 
+ =========
+     class -- not able to inherit
+     method -- not able to override
+     variable -- not able to change the value
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

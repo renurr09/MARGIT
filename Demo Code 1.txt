@@ -1,0 +1,411 @@
+
+
+
+
+Java - Selenium
+================
+
+
+
+Software Testing 
+=================                6000+2000+1400+500+1000+1000+--->500  
+
+
+
+
+Manual 
+
+Automation
+
+tool : selenium ---------------- web based app 	----------free and opensource
+
+	 UFt  --------------web based and &  destop app
+
+script  ---------> Run
+
+language:  Java
+
+
+
+Dev -----  testing  -----  Deployment
+
+
+Core java --------- 20
+
+
+Selenium concepts ----- 15
+
+
+Selenium Frameworks  -----------15  --- DD , POM , Junit , TestNg--- DD POM
+
+================================================
+
+8610332272 - Amirtha
+
+
+
+BDD -cucumber  ---DD  POM  JUNIT
+
+Manual Testing
+
+Tools
+=========
+
+1. Build Tool : maven
+
+2. Source code management Tool : GIT--------(GITHUB----remote)
+
+3. Defet tracking Tool : Jira
+
+4. Integration Tool : Jenkins
+
+
+Interview Preapartion topic
+
+2 real time proj
+
+Mock 
+
+==============
+Resume preparation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+tc1
+
+20
+
+10l error
+
+
+tc2
+
+30
+
+
+tc3
+
+
+40
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Mr.Syed Farith sir ------- 9500746453
+Name :
+Course : Java Selenium
+Mode : Regular - Direct / Online
+Branch : 
+Class Timimg : 9.30am
+Current handler : Amirtha
+Demo attended : 
+
+
+//8610332272 	Amirtha 
+
+
+
+
+JDK  1.8
+Eclipse Oxygen 3a
+
+OOPS:    
+--------
+Object oriented programming structure.
+
+It is method of implementation in which program is organised
+as collection of object, class and methods.
+                  
+					
+Project ------Package-------Class --------- Method --------- Object   
+
+
+class--collection of object,variables and methods
+
+
+method--set of actions to be performed(Set of program statements)  Student Name - Dinesh
+
+
+Object- created at run time(runtime memory allocation)-----example/instance of a class         
+	- used to call method		
+
+Polymorphism
+Abstraction
+Inheritance
+Encapsulation
+
+
+m1---->Student Name - Dinesh    
+
+
+Jdk 1.8
+Eclipse oxygen 3a
+
+		
+Eclipse:
+---------
+Workspace ----->local folder location where the programs you are doing in eclipse are going to be saved.
+ 
+
+2 standard notation or coding standards:
+============================================
+
+1.Pascal notation /initcap notation:        
+----------------------------------
+Each word's first letter should be captial 
+eg :GreensTechnologyTrainning12pm    
+
+Followed in: project name,class name
+
+
+2.Camel notation:        
+---------------
+First word's first letter should be small remaining word's first letter should be captial   
+
+eg : greensTechnologySolutionsLimited
+
+Followed in : object name,method name,variable name 
+ 
+pro-->pack-->class-->method-->obj
+
+Step1:(Project creation)
+------
+Create a java project(File----->New---------->click java project----->Give project name-----Project name must follow pascal's notation)
+------>click finish
+
+step 2:(Package creation)
+--------
+Inside Project---To create package-------->(right click src folder of ur project--->click new----->package---->
+then give package name->finsih
+
+everythg must be in small letters
+package name should starts with org. or com.  --->org.sample (or)  com.data
+
+step 3:(Class creation)
+-------
+Inside your package----To create class--------->right click your package------->click new -----Click class------>Give class name
+---->(class name must follow pascal's notation)---->Finish
+
+step 4:(Method creation)
+-------
+Inside a class --------Give method name (by following  camel notation)and press control - space        
+  
+System.out.println()  ---------> sysout (or) sout control space
+
+step 5:(Main Method creation)
+-------
+type main and press control & space                      
+
+step 6 : object Creation:
+-----------
+classname objname=new Classname();
+             
+step 7 : Method call:
+----------------
+objname.methodname();
+
+
+
+
+
+To get package explorer:
+------------------------------
+window----->Show view----->Package explorer
+
+//control+sapce
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Carrier Objective
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*******************/**********
+BASIC PROGRAM
+==============
+
+package org.hcl.sample;
+
+public class CourseDetails {
+
+	//method creation and method definition
+	private void javaCourse() {
+		System.out.println("Java class started >>");
+	}
+	
+	//create 2nd method
+	private void pythonCourse() {
+		System.out.println("Python class not started...>>");
+	}
+	
+	//create main method ----prg execution started from main
+	public static void main(String[] args) {
+		
+		//object creation
+		//classname obj=new Classname();
+		CourseDetails c = new CourseDetails();
+		
+		//7.method calling
+		c.pythonCourse();
+		c.javaCourse();
+	}
+}
+
+
+
+
+
+
+
+output
+=====
+Python class not started...>>
+Java class started >>
+
+
+
+
+
+
+
+Karthick Raja                         9080959116
+Naveen                           	8939536921
+Nithya                                 7867958420
+Nithya                                      9790463244
+Premalatha                               7010304763
+Sameema	                                  8610395479
+Samyutha	                                9585961873
+SivaBharathi                                8056328107
+Sudarshan                                   8870544133
+Vignesh                                      9003013522
+Vaishu                                          6381840181
+Rabina                                            8072446492
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

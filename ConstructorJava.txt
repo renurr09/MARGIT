@@ -1,0 +1,116 @@
+Constructor:
+=========
+It is a special method which will get automatically invoked when we create object for the class(implicit call)
+
+Class name & Constructor name should be same. 
+Constructor does not have any return type.
+
+
+Syntax:                                             
+=======
+ public void  methodname(){
+//business logic                                                       
+
+}
+
+Classname objname = new Classname();
+objname.methodname();
+
+Types:
+======
+1)Non-Parameterized constructor/Non-argument based constructor.
+2)Parameterized constructor/argument based constructor.
+
+                                                                           
+Syntax for a normal method:
+==========================
+public void methodname(){
+
+//business logic
+
+}
+
+To call a method:
+================
+classname obj=new classname();
+obj.methodname();
+
+Syntax for a Constructor:
+==================
+==============
+public  classname(){
+//logic
+}
+
+To call constructor:
+classname obj=new classname();
+
+Constructor					
+========					
+1.Constructor is a special method,whenever object is created it will get invoked automatically(implicit call)
+Classname obj=new classname();
+2.Constructor name and class name must be same
+3.Constructor wont have any return type.
+
+Method:
+======
+1.We need to explicitly  call a method(objname.methodname())		public Sample(int a){
+2.For a method,we can give any name.					            }
+3.Method will always have a return type			              public void data(int age ){
+
+Note:							                                 
+====
+Constructor overloading---is possible
+Constructor overriding ------not at all possible
+
+
+class Sample
+
+(20);
+Constructor Chaining:
+===============
+Calling one constructor inside another constructor.
+To avoid multiple objects creation ,we go for constructor chaining
+
+We can achieve this using this() and super().
+
+this -------- represents Current class 
+this()----------represents current class  constructor
+
+super--------represents parent class
+super()----------represents parent class  constructor
+
+Note:
+===
+this() and super() method should be always given in the first line of constructor
+
+
+Child and parent:
+================
+Whenever u create object for a class------it will check Whether extends is there or not
+
+a)If extends keyword is there-------Parent class constructor and then your child class constructor
+
+if you call any parent class constructor explicitly using super keyword-----then that parent class constructor
+will get invoked
+
+otherwise whenever u create object for child class---it will invoke the parent class Non-Parameterised 
+Constructor  and then my current class constructor.
+
+
+
+
+
+//types of variables
+//singleton
+//fileoperation
+//encapsulation
+
+
+
+
+
+
+
+
+

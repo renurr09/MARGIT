@@ -1,0 +1,172 @@
+Array:
+===== 
+Array is used to store multiple values of similar datatype in a single variable.           12345678       
+Array is an index based.                                                                   java 123
+
+int age = 12;
+int age=123;
+
+size-5--> 4-index
+
+Disdvantages:                           int age=12;
+---------------
+1.Size of array fixed at compile time(static)---we cant change the size at run time      size=5   0-4 value        
+2.Memory wastage can be high                                                               
+3.Only values of similar datatype can be stored.                int a = 12;     int a=123;   int a=34567;
+                                                                                        
+                                                           
+Array declaration syntax:                                 
+========================   
+                                 5
+Datatype [] var  = new DataType[size]; 
+
+int  a[] = new int[5]                  index= size-1                                     
+
+                  0   1    2    3     4
+Datatype var [] ={val1,val2,val3,val4,val5};
+
+int a []={10,20,30,40,10};
+
+String [] s={"Anu","Janani","Priya"};
+
+int num[]=new int[5];               
+
+
+5*4 =20 bytes
+size=5(Index varies from 0 to size-1)
+
+0	1	2	3	4
+
+
+1    2       3     4
+i=0  i<5  p-a[i]   i++
+
+i=0  0<5    a[0]    1
+i=1 1<5t    a[1]    2
+i=2 2<5t    a[2]    3
+i=3 3<5t    a[3]    4
+i=4 4<5t    a[4]    5
+i=5 5<5false---------------->End
+
+
+
+
+
+
+
+
+
+
+
+
+int  a [] = new int [5]
+
+
+Values initialization:
+==============
+var[index]=value;
+
+a[0]=10;
+a[1]=20;
+a[2]=30;
+a[3]=40;
+a[4]=50;
+
+Enhanced for loop/ for each
+====================
+for(DataType Newvarible: StoredVariable){
+bus logic;
+}
+
+normal forloop:
+-------------------
+It is index based.
+We can apply conditions
+We can set the limit of execution and it can be print in both forward and reverse order
+
+Index based error possible in normal for loop
+
+enhanced forloop:
+-------------------
+Its is value based.
+We can't apply conditions
+We can't set the limit of execution and it can be print only in forward order 
+Index based error  not possible in enhanced for loop
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Task:
+------
+Sum
+Average
+Duplicates removing
+
+
+
+int a=10;
+
+Arrays:
+=====
+
+int[] a=new int[5];
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
